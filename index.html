@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proto Avion — Fret aérien</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%E2%9C%88%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <!-- Chargement -->
+    <div id="loading" class="screen">
+      <div class="logo">PROTO<span>AVION</span></div>
+      <div class="bar"><div id="loadbar"></div></div>
+      <div id="loadtext">Génération du monde…</div>
+    </div>
+
+    <!-- Écran titre -->
+    <div id="title" class="screen hidden">
+      <div class="logo">PROTO<span>AVION</span></div>
+      <div class="subtitle">Pilote de brousse — fret aérien sur l'archipel de Vallonie</div>
+      <div class="menu">
+        <button id="btn-continue" class="big">Continuer</button>
+        <button id="btn-new" class="big">Nouvelle partie</button>
+        <button id="btn-controls">Commandes &amp; HOTAS</button>
+        <button id="btn-settings">Paramètres</button>
+      </div>
+      <div class="pitch">
+        Récupérez des cargaisons au <b>bureau de fret</b> avec leur manifeste, chargez les caisses dans votre
+        avion, livrez-les dans un autre aéroport et gagnez de quoi entretenir et améliorer votre appareil.
+      </div>
+    </div>
+
+    <!-- HUD -->
+    <div id="hud" class="hidden">
+      <div id="crosshair"></div>
+      <div id="prompt" class="hidden"></div>
+      <div id="status">
+        <div id="money"></div>
+        <div id="location"></div>
+        <div id="jobs"></div>
+      </div>
+      <div id="flighthud" class="hidden">
+        <div class="cell"><label>VITESSE</label><span id="h-ias">0</span><small>kt</small></div>
+        <div class="cell"><label>ALTITUDE</label><span id="h-alt">0</span><small>ft</small></div>
+        <div class="cell"><label>HAUTEUR</label><span id="h-agl">0</span><small>ft</small></div>
+        <div class="cell"><label>VARIO</label><span id="h-vs">0</span><small>ft/min</small></div>
+        <div class="cell"><label>CAP</label><span id="h-hdg">000</span><small>°</small></div>
+        <div class="cell"><label>GAZ</label><span id="h-thr">0</span><small>%</small></div>
+        <div class="cell"><label>VOLETS</label><span id="h-flaps">0</span></div>
+        <div class="cell"><label>CARBURANT</label><span id="h-fuel">0</span><small>L</small></div>
+        <div class="cell"><label>G</label><span id="h-g">1.0</span></div>
+      </div>
+      <div id="navarrow" class="hidden"><div class="arrow">▲</div><div id="navtext"></div></div>
+      <div id="warn" class="hidden"></div>
+      <div id="toasts"></div>
+      <div id="clickhint" class="hidden">Cliquez pour reprendre le contrôle</div>
+    </div>
+
+    <!-- Carte -->
+    <div id="map" class="hidden">
+      <canvas id="mapcanvas" width="900" height="900"></canvas>
+      <div class="maplegend">Carte de Vallonie — <b>M</b> pour fermer · molette : zoom</div>
+    </div>
+
+    <!-- Panneau modal générique -->
+    <div id="modal" class="hidden">
+      <div id="modalbox">
+        <div id="modalhead"><h2 id="modaltitle"></h2><button id="modalclose" title="Fermer (Échap)">✕</button></div>
+        <div id="modalbody"></div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
