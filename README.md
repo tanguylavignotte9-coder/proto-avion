@@ -6,6 +6,13 @@ livrez-les dans d'autres aéroports et gagnez de quoi entretenir et améliorer v
 
 ## Lancer le jeu
 
+### Windows : en 1 clic
+Double-cliquez sur **`Jouer.bat`**. Au premier lancement il installe les dépendances (connexion internet requise),
+puis ouvre le jeu dans votre navigateur. Laissez la fenêtre noire ouverte pendant la partie ; fermez-la pour arrêter.
+Prérequis : [Node.js](https://nodejs.org) (version LTS) installé une fois pour toutes — le script ouvre la page de téléchargement s'il est absent.
+
+### Autres systèmes / en ligne de commande
+
 ```bash
 npm install
 ```
