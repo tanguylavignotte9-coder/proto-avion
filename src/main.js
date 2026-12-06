@@ -374,6 +374,8 @@ class Game {
   }
 
   onModal(open, kind) {
+    // depuis l'écran titre : on masque l'intro pendant que la fenêtre est ouverte
+    if (this.mode === 'title') document.getElementById('title').classList.toggle('hidden', open);
     if (open) {
       this.input.exitLock();
       this.ui.setClickHint(false);

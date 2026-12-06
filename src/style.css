@@ -54,7 +54,7 @@ button.big { font-size: 20px; padding: 12px 24px; min-width: 280px; }
 #mapcanvas { max-height: 90vh; max-width: 95vw; border: 2px solid #567; border-radius: 6px; background: #123; }
 .maplegend { margin-top: 6px; color: #bcd; font-size: 14px; }
 
-#modal { position: fixed; inset: 0; background: rgba(0,0,0,0.55); z-index: 40; display: flex; align-items: center; justify-content: center; }
+#modal { position: fixed; inset: 0; background: rgba(0,0,0,0.55); z-index: 60; display: flex; align-items: center; justify-content: center; }
 #modalbox { width: min(1050px, 95vw); max-height: 90vh; display: flex; flex-direction: column; background: #16202b; border: 1px solid #3d5266; border-radius: 10px; box-shadow: 0 10px 40px rgba(0,0,0,0.6); }
 #modalhead { display: flex; align-items: center; justify-content: space-between; padding: 12px 18px; border-bottom: 1px solid #2d3e50; }
 #modalhead h2 { margin: 0; font-size: 22px; }
